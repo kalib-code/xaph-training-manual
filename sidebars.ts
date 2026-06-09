@@ -63,6 +63,31 @@ const sidebars: SidebarsConfig = {
         'operating/local-church-campus-registration-packet',
       ],
     },
+    {
+      type: 'category',
+      label: 'Materials',
+      link: {
+        type: 'doc',
+        id: 'materials/index',
+      },
+      items: [
+        'materials/pastor-and-church-alignment-form',
+        'materials/approved-overseer-and-leader-list',
+        'materials/student-missionary-commitment-form',
+        'materials/campus-missionary-readiness-checklist',
+        'materials/testimony-form',
+        'materials/witnessing-strategy-sheet',
+        'materials/campus-survey-and-spiritual-needs-form',
+        'materials/individual-progress-report',
+        'materials/student-referral-and-care-form',
+        'materials/dgroup-responsibilities-sheet',
+        'materials/knowing-christ-lesson-handouts',
+        'materials/baptism-in-the-holy-spirit-seminar-outline',
+        'materials/stronghold-deliverance-and-spiritual-warfare-referral-guide',
+        'materials/campus-program-proposal-template',
+        'materials/semester-report-template',
+      ],
+    },
   ],
 };
 

@@ -18,8 +18,10 @@ Use this public manual to train local churches to pray for campuses, share Chris
 
 - [Training Manuals](/training)
 - [Operating Documents](/operating)
+- [Materials](/materials)
 - [Student Missionary Training Manual](/training/student-missionary-training-manual)
 - [Knowing Christ Bible Study Manual](/training/knowing-christ-bible-study-manual)
+- [Campus Missionary Readiness Checklist](/materials/campus-missionary-readiness-checklist)
 
 ## Public Use Note
 
